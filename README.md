@@ -1,8 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,45:123B5D,100:00D4FF&height=220&section=header&text=Marcos%20Flores&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=CYBERSECURITY%20%7C%20NETWORK%20SECURITY%20%7C%20RISK%20%26%20INCIDENT%20RESPONSE&descSize=14&descAlignY=58&animation=fadeIn" width="100%" alt="Cybersecurity profile banner"/>
+<h1>⚡ MARCOS FLORES</h1>
+<h3>CYBERSECURITY • NETWORK SECURITY • RISK & INCIDENT RESPONSE</h3>
+<p><code>SECURITY MINDED</code> <code>NETWORKS</code> <code>CRYPTOGRAPHY</code> <code>SECURE DEVELOPMENT</code></p>
 
-[🇬🇧 English](#english)　|　[🇲🇽 Español](#español)
+<a href="#english"><img src="https://flagcdn.com/w40/gb.png" width="22" alt="United Kingdom"/> English</a>　|　<a href="#español"><img src="https://flagcdn.com/w40/mx.png" width="22" alt="México"/> Español</a>
 
 <a href="https://github.com/marcosboltor"><img src="https://komarev.com/ghpvc/?username=marcosboltor&style=for-the-badge&color=0e7490&label=PROFILE+VIEWS" alt="Profile views"/></a>
 <a href="https://github.com/marcosboltor?tab=followers"><img src="https://img.shields.io/github/followers/marcosboltor?style=for-the-badge&color=123B5D&label=FOLLOWERS" alt="GitHub followers"/></a>
@@ -98,9 +100,11 @@ Collaborative academic project developed for a Cryptography course: a Python-bas
 
 | Language | Proficiency |
 |:---|:---|
-| 🇲🇽 **Spanish** | Native |
-| 🇬🇧 **English** | B2 — Upper-intermediate |
-| 🇯🇵 **Japanese** | JLPT N5 |
+| Flag | Language | Proficiency |
+|:---:|:---|:---|
+| <img src="https://flagcdn.com/w40/mx.png" width="28" alt="Mexico"/> | **Spanish** | Native |
+| <img src="https://flagcdn.com/w40/gb.png" width="28" alt="United Kingdom"/> | **English** | B2 — Upper-intermediate |
+| <img src="https://flagcdn.com/w40/jp.png" width="28" alt="Japan"/> | **Japanese** | JLPT N5 |
 
 </div>
 
@@ -215,9 +219,11 @@ Proyecto académico colaborativo desarrollado para una materia de Criptografía.
 
 | Idioma | Nivel |
 |:---|:---|
-| 🇲🇽 **Español** | Nativo |
-| 🇬🇧 **Inglés** | B2 — Intermedio alto |
-| 🇯🇵 **Japonés** | JLPT N5 |
+| Bandera | Idioma | Nivel |
+|:---:|:---|:---|
+| <img src="https://flagcdn.com/w40/mx.png" width="28" alt="México"/> | **Español** | Nativo |
+| <img src="https://flagcdn.com/w40/gb.png" width="28" alt="Reino Unido"/> | **Inglés** | B2 — Intermedio alto |
+| <img src="https://flagcdn.com/w40/jp.png" width="28" alt="Japón"/> | **Japonés** | JLPT N5 |
 
 </div>
 
@@ -245,6 +251,6 @@ Me interesa seguir creciendo en ciberseguridad e ingeniería de seguridad, así 
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D4FF,55:123B5D,100:0B1020&height=110&section=footer" width="100%" alt="Decorative footer"/>
+<sub>⚡ Built with curiosity, secured by design. • Construido con curiosidad, protegido desde el diseño.</sub>
 
 </div>
